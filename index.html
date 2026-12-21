@@ -1,1 +1,471 @@
 
+
+
+
+
+
+
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="nav-content">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#personal">PERSONAL INFO</a>
+        <a href="#hobbies">HOBBIES</a>
+        <a href="#favorites">FAVORITES</a>
+        <a href="#dreams">DREAMS</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<main class="container">
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-layout">
+
+        <div class="hero-photo-frame">
+            <img src="images/my-photo.jpg" alt="Photo of Yrish Anne"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+            <div class="hero-photo-placeholder" style="display:none;">
+                <i class="fa-regular fa-image"></i>
+                <span>ADD YOUR<br>PICTURE HERE</span>
+                <small>images/my-photo.jpg</small>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <span class="hero-label">
+                ✿ BSIT STUDENT • CAVITE STATE UNIVERSITY
+            </span>
+
+            <h1>
+                Hello, I'm <span>Yrish Anne.</span>
+            </h1>
+
+            <p>
+                Welcome to my little corner of the internet!
+                I'm a college student who enjoys music, taking
+                pictures, discovering new things, and creating
+                beautiful memories with the people I love.
+            </p>
+
+            <a href="#about" class="hero-button">
+                EXPLORE MY WORLD &nbsp; →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+    <div class="section-heading">
+        <span class="eyebrow">A LITTLE INTRODUCTION</span>
+        <h2>Get to Know Me</h2>
+        <p>A small introduction about the person behind this page.</p>
+    </div>
+
+    <div class="about-box">
+        <div>
+            <img class="about-photo" src="images/my-photo.jpg" alt="Yrish Anne's portrait"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+            <div class="about-decoration" style="display:none;">
+                <i class="fa-regular fa-heart"></i>
+                <span>ADD YOUR PHOTO: images/my-photo.jpg</span>
+            </div>
+        </div>
+
+        <div class="about-text">
+            <span class="eyebrow">HELLO THERE!</span>
+            <h3>Nice to meet you!</h3>
+
+            <p>
+                I'm Yrish Anne Z. Magalang, an 18-year-old
+                college student from Silang, Cavite.
+                I would describe myself as talkative, caring,
+                sometimes shy, and a little moody.
+                I enjoy simple things in life, especially
+                listening to music, watching videos,
+                going on food trips, and spending time
+                with my family and friends.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PERSONAL INFORMATION -->
+
+<section class="section" id="personal">
+    <div class="section-heading">
+        <span class="eyebrow">THE BASICS</span>
+        <h2>Personal Information</h2>
+        <p>Some details about me and my background.</p>
+    </div>
+
+    <div class="info-list">
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-regular fa-user"></i></div>
+
+                <div class="card-title">
+                    <h3>Personal Details</h3>
+                    <p>My basic information and background.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li><strong>Full Name:</strong> Yrish Anne Z. Magalang</li>
+                    <li><strong>Birthday:</strong> April 14</li>
+                    <li><strong>Age:</strong> 18 years old</li>
+                    <li><strong>Zodiac Sign:</strong> Aries - Fire Sign</li>
+                    <li><strong>Hometown:</strong> Bulihan, Silang, Cavite</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+
+                <div class="card-title">
+                    <h3>Education</h3>
+                    <p>My current academic journey.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li><strong>School:</strong> Cavite State University - Silang Campus</li>
+                    <li><strong>Course:</strong> Bachelor of Science in Information Technology</li>
+                    <li><strong>Section:</strong> BSIT - 1A</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- HOBBIES -->
+
+<section class="section" id="hobbies">
+    <div class="section-heading">
+        <span class="eyebrow">THINGS I ENJOY</span>
+        <h2>Hobbies & Interests</h2>
+        <p>Activities that make my free time more enjoyable.</p>
+    </div>
+
+    <div class="info-list">
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+
+                <div class="card-title">
+                    <h3>Watching TikTok</h3>
+                    <p>Enjoying entertaining and interesting videos.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>I enjoy watching TikTok videos during my free time.</li>
+                    <li>I like funny, entertaining, and relatable content.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-headphones"></i></div>
+
+                <div class="card-title">
+                    <h3>Listening to Music</h3>
+                    <p>Music is one of my favorite ways to relax.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>I enjoy listening to different kinds of music.</li>
+                    <li>Music helps me relax and enjoy my day.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-camera"></i></div>
+
+                <div class="card-title">
+                    <h3>Photography & Memories</h3>
+                    <p>Keeping special moments through pictures.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>I love taking pictures of memorable experiences.</li>
+                    <li>I enjoy looking back at old pictures and remembering special moments.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-utensils"></i></div>
+
+                <div class="card-title">
+                    <h3>Food Trips</h3>
+                    <p>Exploring food with family and friends.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>I enjoy trying different kinds of food.</li>
+                    <li>Food trips are more memorable when shared with people I love.</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- FAVORITES -->
+
+<section class="section" id="favorites">
+    <div class="section-heading">
+        <span class="eyebrow">MY LITTLE FAVORITES</span>
+        <h2>Things I Love</h2>
+        <p>A few of my favorite things.</p>
+    </div>
+
+    <div class="info-list">
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+
+                <div class="card-title">
+                    <h3>Favorite Colors</h3>
+                    <p>The colors I always love.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li><strong>Colors:</strong> Purple, Pink, and White.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-pizza-slice"></i></div>
+
+                <div class="card-title">
+                    <h3>Favorite Food & Drink</h3>
+                    <p>My favorite things to eat and drink.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li><strong>Food:</strong> Pizza, Chicken, and Fries.</li>
+                    <li><strong>Drink:</strong> Milk Tea, especially Coco.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-film"></i></div>
+
+                <div class="card-title">
+                    <h3>Favorite Movie & Season</h3>
+                    <p>Some things that I always enjoy.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li><strong>Movie:</strong> Four Sisters and a Wedding.</li>
+                    <li><strong>Favorite Season:</strong> Christmas.</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- DREAMS -->
+
+<section class="section" id="dreams">
+    <div class="section-heading">
+        <span class="eyebrow">LOOKING FORWARD</span>
+        <h2>Goals & Dreams</h2>
+        <p>Little dreams and big plans for my future.</p>
+    </div>
+
+    <div class="info-list">
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-plane"></i></div>
+
+                <div class="card-title">
+                    <h3>Dream Destinations</h3>
+                    <p>Places I hope to visit someday.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>Paris</li>
+                    <li>United States</li>
+                    <li>Japan</li>
+                    <li>South Korea</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+
+                <div class="card-title">
+                    <h3>My Life Goals</h3>
+                    <p>What I want to achieve in life.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>Become successful in life.</li>
+                    <li>Build a stable career.</li>
+                    <li>Provide my family with a comfortable life.</li>
+                    <li>Make more meaningful memories with my loved ones.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="info-card">
+            <div class="card-top">
+                <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+
+                <div class="card-title">
+                    <h3>My Motivation</h3>
+                    <p>The people who inspire me to keep going.</p>
+                </div>
+
+                <button class="view-btn" onclick="toggleCard(this)">VIEW DETAILS +</button>
+            </div>
+
+            <div class="card-details">
+                <ul>
+                    <li>My family and the people I love inspire me to work hard and achieve my dreams.</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote-section">
+    <span class="eyebrow">A LITTLE REMINDER</span>
+
+    <div class="quote">
+        "Collect moments, make memories, and enjoy the little things in life."
+    </div>
+
+    <p>— A little piece of me ♡</p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <span class="eyebrow">LET'S STAY CONNECTED</span>
+    <h2>Thank You for Visiting!</h2>
+
+    <p>
+        I'm glad you took the time to get to know me.
+        Feel free to connect with me through my social media!
+    </p>
+
+    <div class="social-links">
+        <!-- Replace # with your actual profile links -->
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+
+        <a href="#" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 Yrish Anne Z. Magalang | All Rights Reserved</p>
+    <p class="footer-note">Made with love ♡</p>
+</footer>
+
+<script>
+function toggleCard(button) {
+    const card = button.closest(".info-card");
+    const details = card.querySelector(".card-details");
+
+    details.classList.toggle("show");
+
+    if (details.classList.contains("show")) {
+        button.textContent = "SHOW LESS −";
+    } else {
+        button.textContent = "VIEW DETAILS +";
+    }
+}
+</script>
+
+</body>
+</html>
+
